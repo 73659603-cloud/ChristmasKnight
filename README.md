@@ -10,7 +10,7 @@ Videojuego de acción en vista cenital (*top-down shooter* estilo *Soul Knight*)
 
 | Selección de Héroe en Escenario 3D | Combate, Niebla de Guerra y HUD |
 | :---: | :---: |
-| ![Menú 3D ChristmasKnight](Capturas/menu.jpg) | ![Gameplay ChristmasKnight](Capturas/gameplay.jpg) |
+| ![Menú 3D ChristmasKnight](Capturas/menu.png) | ![Gameplay ChristmasKnight](Capturas/gameplay.png) |
 
 ---
 
